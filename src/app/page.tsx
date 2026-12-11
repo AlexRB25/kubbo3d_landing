@@ -8,6 +8,9 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { ABOUT, CONTACT, SERVICES } from "@/lib/content";
 import { loadPlans } from "@/lib/plans";
 
+/** The Kubbo3D calculator app on Google Play (the store checks that the brand's site leads to it). */
+const PLAY_URL = "https://play.google.com/store/apps/details?id=com.kubbo3d.app";
+
 // Plans are edited in Supabase: the page is rebuilt every few minutes to show the changes.
 export const revalidate = 300;
 
@@ -36,6 +39,20 @@ export default async function LandingPage() {
               filamento e impresoras. Todo con una sola cuenta.
             </p>
             <HeroActions />
+            <a
+              href={PLAY_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-3 rounded-xl border border-line bg-[#101315] px-4 py-2 text-left hover:border-brand"
+            >
+              <svg viewBox="0 0 24 24" className="size-7 text-brand" fill="currentColor" aria-hidden>
+                <path d="M4 2.5v19l16-9.5z" />
+              </svg>
+              <span className="flex flex-col leading-tight">
+                <span className="text-[11px] uppercase tracking-wide text-muted">Disponible en</span>
+                <span className="text-lg font-semibold">Google Play</span>
+              </span>
+            </a>
           </div>
         </section>
 
@@ -135,6 +152,9 @@ export default async function LandingPage() {
                 {service.name}
               </a>
             ))}
+            <a href={PLAY_URL} target="_blank" rel="noreferrer" className="hover:text-fg">
+              App en Google Play
+            </a>
             <a href="/privacidad" className="hover:text-fg">
               Privacidad
             </a>
