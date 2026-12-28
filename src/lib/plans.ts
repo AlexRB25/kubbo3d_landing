@@ -34,7 +34,7 @@ export const FALLBACK_PLANS: Plan[] = [
     max_products: 15,
     max_printers: 2,
     tool_runs_month: 10,
-    storage_mb: 50,
+    storage_mb: 100,
     color_export: false,
     features: ["Calculadora en la web y en la app", "Costos, precios por canal y ganancias", "Todas las herramientas 3D", "Soporte por correo"],
     highlighted: false,
