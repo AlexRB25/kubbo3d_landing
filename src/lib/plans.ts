@@ -34,7 +34,7 @@ export const FALLBACK_PLANS: Plan[] = [
     max_products: 15,
     max_printers: 2,
     tool_runs_month: 10,
-    storage_mb: 500,
+    storage_mb: 50,
     color_export: false,
     features: ["Calculadora en la web y en la app", "Costos, precios por canal y ganancias", "Todas las herramientas 3D", "Soporte por correo"],
     highlighted: false,
@@ -51,7 +51,7 @@ export const FALLBACK_PLANS: Plan[] = [
     max_products: 150,
     max_printers: 5,
     tool_runs_month: 150,
-    storage_mb: 5120,
+    storage_mb: 1024,
     color_export: true,
     features: ["Todo lo de Gratis", "Inventario de filamento y productos", "Ventas, gastos y mantenimiento", "Descargas con colores para tu laminador"],
     highlighted: false,
@@ -68,7 +68,7 @@ export const FALLBACK_PLANS: Plan[] = [
     max_products: null,
     max_printers: 15,
     tool_runs_month: 600,
-    storage_mb: 20480,
+    storage_mb: 5120,
     color_export: true,
     features: ["Todo lo de Maker", "Soporte prioritario"],
     highlighted: true,
@@ -85,7 +85,7 @@ export const FALLBACK_PLANS: Plan[] = [
     max_products: null,
     max_printers: null,
     tool_runs_month: null,
-    storage_mb: 102400,
+    storage_mb: 20480,
     color_export: true,
     features: ["Todo lo de Taller", "Soporte por WhatsApp", "Una sesión de configuración de tu cuenta"],
     highlighted: false,
@@ -113,7 +113,7 @@ const count = (value: number | null, one: string, many: string, unlimited: strin
   value === null ? unlimited : `${value.toLocaleString("es-MX")} ${value === 1 ? one : many}`;
 
 const storage = (mb: number | null) =>
-  mb === null ? "Almacenamiento ilimitado" : mb >= 1024 ? `${Math.round(mb / 1024)} GB en Mis archivos` : `${mb} MB en Mis archivos`;
+  mb === null ? "Almacenamiento ilimitado" : mb >= 1024 ? `${Math.round(mb / 1024)} GB para archivos y fotos` : `${mb} MB para archivos y fotos`;
 
 /** The limits of a plan as lines for its card. */
 export function planLimits(plan: Plan): string[] {

@@ -135,7 +135,7 @@ export function MyPlanPanel() {
         <Meter label="Productos" used={usage.products} limit={plan.max_products} />
         <Meter label="Impresoras" used={usage.printers} limit={plan.max_printers} />
         <Meter label="Descargas de herramientas 3D este mes" used={usage.tool_downloads_month ?? 0} limit={plan.tool_runs_month} />
-        <Meter label="Mis archivos" used={usage.storage_mb} limit={plan.storage_mb} unit=" MB" />
+        <Meter label="Espacio (archivos y fotos)" used={usage.storage_mb} limit={plan.storage_mb} unit=" MB" />
       </section>
     </div>
   );
